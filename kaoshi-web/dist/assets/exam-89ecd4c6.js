@@ -1,0 +1,1 @@
+import{z as e}from"./index-19018714.js";function r(t){return e.get("/exam/result/list",{params:t})}function s(t){return e.get(`/exam/${t}`)}function m(t){return e.post(`/exam/start/${t}`)}function n(t){return e.post("/exam/submit",t)}function u(t){return e.post("/exam/mark",t)}function o(){return e.get("/exam/my")}export{o as a,s as b,n as c,r as g,u as m,m as s};

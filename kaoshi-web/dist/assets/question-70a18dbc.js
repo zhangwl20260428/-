@@ -1,0 +1,1 @@
+import{z as e}from"./index-19018714.js";function u(t){return e.get("/question/list",{params:t})}function s(t){return e.post("/question",t)}function o(t){return e.put("/question",t)}function i(t){return e.delete(`/question/${t}`)}function r(t){return e.get(`/question/paper/${t}`)}export{r as a,s as b,i as d,u as g,o as u};

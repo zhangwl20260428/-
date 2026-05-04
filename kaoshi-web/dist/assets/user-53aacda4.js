@@ -1,0 +1,1 @@
+import{z as r}from"./index-19018714.js";function t(e){return r.get("/user/list",{params:e})}function u(e){return r.post("/user",e)}function n(e){return r.put("/user",e)}function a(e){return r.delete(`/user/${e}`)}function o(e){return r.put("/user/resetPwd",e)}function i(e){return r.put("/user/assignRoles",e)}export{u as a,i as b,a as d,t as g,o as r,n as u};
